@@ -3,3 +3,5 @@
 * [Home](Home)
 * [Operator Profile](Operator-Profile)
 * [Settings](Settings)
+* [Device Info](Device-Info)
+* [Device Errors](Device-Errors)
