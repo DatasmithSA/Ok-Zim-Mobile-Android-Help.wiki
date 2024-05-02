@@ -24,5 +24,5 @@ The following information is provided:
   setting is disabled, the Device Info screen can still be opened, but will require authorization from an Operator.
 * **Date Created:** the date when the operator was created not the system.
 
-![](Images/screens/10_operatio_profile.png)
+![](Images/screens/11_operator_profile.png)
 
