@@ -19,7 +19,7 @@ The following information is provided:
   disabled, the Device Info screen can still be opened, but will require authorization from an Operator with the Supervisor role.
 * **Allow Delete Database:** whether or not the operator is allowed to delete the database on the device using the option from the Main Menu. If this 
   setting is disabled, the Device Info screen can still be opened, but will require authorization from an Operator with the Supervisor role.
-* **Date Created: ** the date when the operator was created not the system.
+* **Date Created:** the date when the operator was created not the system.
 
 ![](Images/screens/10_operatio_profile.png)
 
