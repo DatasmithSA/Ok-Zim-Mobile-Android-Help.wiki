@@ -15,9 +15,11 @@ The following information is provided:
   quantities explicitly.
 * **Allow Edit Device Config:** this setting dictates whether an operator is allowed to edit the application Settings which can be accessed from the Main 
   Menu. If this setting is disabled, the Settings can still be edited, but will require authorization from an Operator with the Supervisor role.
-* **Allow View Device Info: ** whether or not the operator is allowed to open the device information screen from the main menu. If this setting is 
+* **Allow View Device Info:** whether or not the operator is allowed to open the device information screen from the main menu. If this setting is 
   disabled, the Device Info screen can still be opened, but will require authorization from an Operator with the Supervisor role.
-* **Allow Delete Database: ** whether or not the operator is allowed to delete the database on the device using the option from the Main Menu. If this 
+* **Allow Delete Database:** whether or not the operator is allowed to delete the database on the device using the option from the Main Menu. If this 
   setting is disabled, the Device Info screen can still be opened, but will require authorization from an Operator with the Supervisor role.
 * **Date Created: ** the date when the operator was created not the system.
+
+![](Images/screens/10_operatio_profile.png)
 
