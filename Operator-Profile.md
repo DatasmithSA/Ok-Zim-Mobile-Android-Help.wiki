@@ -4,7 +4,7 @@ This screen allows for viewing the currently logged in operator profile and perm
 
 The following information is provided:
 
-**Operator Identifier:** the unique number of the operator on the system.
+* *Operator Identifier:** the unique number of the operator on the system.
 * **Operator Name:** the name of the operator which does not need to be unique on the system.
 * **Allow Take On:** whether or not the operator is allowed to use the Take On process on the mobile app. Supervisors can disable an operator's 
   ability to perform a Take On using this option by changing the setting on the server.
