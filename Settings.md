@@ -29,4 +29,4 @@ The following settings are available on this screen:
 
 
 
-![](Images/screens/13_settings_ok.png)
+![](Images/screens/13_settings_screen.png)
