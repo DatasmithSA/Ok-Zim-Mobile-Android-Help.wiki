@@ -27,3 +27,6 @@ The following settings are available on this screen:
      normal operations.
    * **Log Off Timeout Seconds:** the seconds display here in which time your api response have to come otherwise it gives timeout error.
 
+
+
+![](Images/screens/13_settings_ok.png)
