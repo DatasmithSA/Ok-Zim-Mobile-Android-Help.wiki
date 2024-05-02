@@ -1,1 +1,3 @@
-Welcome to the ok-Zim-Mobile-Android-Help wiki!
+### OKZim  Mobile App Help
+
+![](images/ok_zim_app_logo.webp)
