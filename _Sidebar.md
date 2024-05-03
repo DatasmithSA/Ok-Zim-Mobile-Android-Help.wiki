@@ -9,3 +9,4 @@
   - [New Count](New-Count)
   - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
   - [Location Empty](Location-Empty)
+  - [Enter Item Number/Barcode](Enter-Item-Number/Barcode)
