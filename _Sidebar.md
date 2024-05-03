@@ -15,7 +15,7 @@
   - [Item Quantity](Item-Quantity)
   - [New Slot Id](New-Slot-Id)
 * Stock Take
-  - [New Stock take Entry](New-Stock-take-Entry)
+  - [New Stock Take Entry](New-Stock-Take-Entry)
   - [Another Stock Take Item](Another-Stock-Take-Item)
   - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
 
