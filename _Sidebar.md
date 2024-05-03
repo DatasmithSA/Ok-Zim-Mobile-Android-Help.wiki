@@ -5,6 +5,7 @@
 * [Settings](Settings)
 * [Device Info](Device-Info)
 * [Device Errors](Device-Errors)
+* Take On
 * Cycle Count
   - [New Count](New-Count)
   - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
@@ -13,6 +14,12 @@
   - [Enter Pallet Id](Enter-Pallet-Id)
   - [Item Quantity](Item-Quantity)
   - [New Slot Id](New-Slot-Id)
+* Stock Take
+* Receiving
 * Labelling
   - [New Check](New-Check)
   - [Scan Pallet Label](Scan-Pallet-Label)
+* PutAway
+* Replenishment
+* Picking
+* Loading
