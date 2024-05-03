@@ -17,6 +17,8 @@
 * Stock Take
   - [New Stock take Entry](New-Stock-take-Entry)
   - [Another Stock Take Item](Another-Stock-Take-Item)
+  - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
+
 * Receiving
 * Labelling
   - [New Check](New-Check)
