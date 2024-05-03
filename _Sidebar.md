@@ -7,3 +7,4 @@
 * [Device Errors](Device-Errors)
 * Cycle Count
   - [New Count](New-Count)
+  - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
