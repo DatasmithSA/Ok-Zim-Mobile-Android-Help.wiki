@@ -5,5 +5,5 @@
 * [Settings](Settings)
 * [Device Info](Device-Info)
 * [Device Errors](Device-Errors)
-* Cycle_Count
+* Cycle Count
   - [New Count](New-Count)
