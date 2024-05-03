@@ -15,7 +15,8 @@
   - [Item Quantity](Item-Quantity)
   - [New Slot Id](New-Slot-Id)
 * Stock Take
-  - [New Stock take Entry](New-Stock-take-Entry)
+  - [New Stock take Entry](New-Stock-take-Entry)Another Stock Take Item
+  - [Another Stock Take Item](Another-Stock-Take-Item)
 * Receiving
 * Labelling
   - [New Check](New-Check)
