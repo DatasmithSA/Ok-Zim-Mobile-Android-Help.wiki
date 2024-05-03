@@ -12,3 +12,4 @@
   - [Enter Item Number/Barcode](Enter-Item-Number/Barcode)
   - [Enter Pallet Id](Enter-Pallet-Id)
   - [Item Quantity](Item-Quantity)
+  - [New Slot Id](New-Slot-Id)
