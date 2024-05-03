@@ -6,6 +6,10 @@
 * [Device Info](Device-Info)
 * [Device Errors](Device-Errors)
 * Take On
+  - [Stock Take List](Stock-Take-List)  
+  - [Select Stock Take Number](Select-Stock-Take-Number)  
+  - [Stock Take Product](Stock-Take-Product)  
+  - [Product Detail Stock Take](Product-Detail-Stock-Take)
 * Cycle Count
   - [New Count](New-Count)
   - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
@@ -20,7 +24,6 @@
   - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
   - [Stock Take Item Details](Stock-Take-Item-Details)
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
-
 
 * Receiving
 * Labelling
