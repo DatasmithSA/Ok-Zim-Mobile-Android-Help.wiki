@@ -33,3 +33,5 @@
 * Replenishment
 * Picking
 * Loading
+ - [New Load](New-Load)
+ - [Trolley Label Shipment Barcode](Trollye-Label-Shipment-Barcode)
