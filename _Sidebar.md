@@ -27,7 +27,7 @@
 
 * Receiving
 * Labelling
-  - [New Check](New-Check)
+  - [New Check Labelling](New-Check-Labelling)
   - [Scan Pallet Label](Scan-Pallet-Label)
 * PutAway
 * Replenishment
