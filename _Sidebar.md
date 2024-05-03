@@ -13,3 +13,6 @@
   - [Enter Pallet Id](Enter-Pallet-Id)
   - [Item Quantity](Item-Quantity)
   - [New Slot Id](New-Slot-Id)
+* Labelling
+  - [New Check](New-Check)
+  - [Scan Pallet Label](Scan-Pallet-Label)
