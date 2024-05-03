@@ -7,3 +7,9 @@
 * [Device Errors](Device-Errors)
 * Cycle Count
   - [New Count](New-Count)
+  - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
+  - [Location Empty](Location-Empty)
+  - [Enter Item Number/Barcode](Enter-Item-Number/Barcode)
+  - [Enter Pallet Id](Enter-Pallet-Id)
+  - [Item Quantity](Item-Quantity)
+  - [New Slot Id](New-Slot-Id)
