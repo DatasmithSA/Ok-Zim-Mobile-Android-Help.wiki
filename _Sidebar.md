@@ -36,6 +36,11 @@
   - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
 
 * Replenishment
+ - [New Replenishment](New-Replenishment)
+ - [Destination Location](Destination-Location)
+ - [Check Digit Replenishment](Check-digit-Replenishment)
+ - [Scan PalletId Replenishment](Scan-PalletId-Replenishment)
+
 * Picking
 * Loading
  - [New Load](New-Load)
