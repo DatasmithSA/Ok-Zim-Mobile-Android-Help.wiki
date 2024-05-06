@@ -24,7 +24,6 @@
   - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
   - [Stock Take Item Details](Stock-Take-Item-Details)
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
-
 * Receiving
 * Labelling
   - [New Check Labelling](New-Check-Labelling)
@@ -34,14 +33,19 @@
   - [Next Pallet Id](Next-Pallet-Id)
   - [Scan Pallet Id](Scan-Pallet-Id)
   - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
-
 * Replenishment
  - [New Replenishment](New-Replenishment)
  - [Destination Location](Destination-Location)
  - [Check Digit Replenishment](Check-digit-Replenishment)
  - [Scan PalletId Replenishment](Scan-PalletId-Replenishment)
-
 * Picking
+  - [New Order Picking](New-Order-Picking)
+  - [Pick Location Picking](Pick-Location-Picking)
+  - [Barcode Picking](Barcode-Picking)
+  - [Trolley Number Picking](Trolley-Number-Picking)
+  - [Batch Code Picking](Batch-Code-Picking)
+  - [Pick Cases Picking](Pick-Cases-Picking)
+  - [New Trolley Number Picking](New-Trolley-Number-Picking)
 * Loading
  - [New Load](New-Load)
  - [Trolley Label Shipment Barcode](Trollye-Label-Shipment-Barcode)
