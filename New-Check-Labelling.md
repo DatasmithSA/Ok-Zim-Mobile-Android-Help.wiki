@@ -1,7 +1,7 @@
 
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives to option "Yes" and "No"
+This screen gives you two options "Yes" and "No".
 If you want to do cycle count process than click on "Yes" button, otherwise click on "No" button. 
 
 
