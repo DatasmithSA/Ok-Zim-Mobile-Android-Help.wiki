@@ -25,6 +25,7 @@
   - [Stock Take Item Details](Stock-Take-Item-Details)
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
 * Receiving
+  - [New Order Receiving](New-Order-Receiving)
 * Labelling
   - [New Check Labelling](New-Check-Labelling)
   - [Scan Pallet Label](Scan-Pallet-Label)
@@ -47,5 +48,5 @@
   - [Pick Cases Picking](Pick-Cases-Picking)
   - [New Trolley Number Picking](New-Trolley-Number-Picking)
 * Loading
- - [New Load](New-Load)
- - [Trolley Label Shipment Barcode](Trollye-Label-Shipment-Barcode)
+  - [New Load](New-Load)
+  - [Trolley Label Shipment Barcode](Trollye-Label-Shipment-Barcode)
