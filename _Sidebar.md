@@ -27,7 +27,7 @@
 * Receiving
   - [New Order Receiving](New-Order-Receiving)
   - [PO Number Receiving](PO-Number-Receiving)
-  - [Item Number Receiving](itemm-Number-Receiving) 
+  - [Item Number Receiving](item-Number-Receiving) 
   - [Pallet Count Receiving](Pallet-Count-Receiving)
   - [Control Number Receiving](Control-Number-Receiving)
   - [Item Quantity Code Date Receiving](Item-Quantity-Code-Date-Receiving)
