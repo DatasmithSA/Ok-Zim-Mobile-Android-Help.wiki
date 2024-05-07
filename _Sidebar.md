@@ -26,6 +26,13 @@
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
 * Receiving
   - [New Order Receiving](New-Order-Receiving)
+  - [PO Number Receiving](PO-Number-Receiving)
+  - [Item Number Receiving](itemm-Number-Receiving) 
+  - [Pallet Count Receiving](Pallet-Count-Receiving)
+  - [Control Number Receiving](Control-Number-Receiving)
+  - [Item Quantity Code Date Receiving](Item-Quantity-Code-Date-Receiving)
+  - [Batch Code Receiving](Batch-Code-Receiving)
+  - [Another Item Receiving](Another-Item-Receiving)
 * Labelling
   - [New Check Labelling](New-Check-Labelling)
   - [Scan Pallet Label](Scan-Pallet-Label)
