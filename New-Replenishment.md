@@ -1,7 +1,6 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives you two boxes for entering information,
-1. Slot Id : Enter Slot Id
-2. Slot Check Digit : Enter Slot Check Digit. (According to this digit after Empty Location screen it will display next screen may be its an Enter item number / barcode or may be its Pallet Id screen)
+This screen gives you two options "Yes" and "No".
+If you want to do Replenishment process than click on "Yes" button, otherwise click on "No" button. 
 
 ![](Images/screens/replenishment/1_new_replenishment.png)
