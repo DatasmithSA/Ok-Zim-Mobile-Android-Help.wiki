@@ -2,4 +2,4 @@
 
 * You have to enter Control Number here.
 
-![](Images/screens/cycleCount/6_control_number_receiving.png)
+![](Images/screens/receiving/6_control_number_receiving.png)
