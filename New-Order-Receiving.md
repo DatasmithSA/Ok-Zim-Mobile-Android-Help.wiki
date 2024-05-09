@@ -1,5 +1,7 @@
 ![](Images/ok_zim_app_logo.webp)
 
-* Enter PO (Purchase Order) number here.
 
-![](Images/screens/receiving/2_po_number_receiving.png)
+This screen gives you options "Yes" and "No"
+If you want to do Receiving process than click on "Yes" button, otherwise click on "No" button. 
+
+![](Images/screens/receiving/1_new_order_receiving.png)
