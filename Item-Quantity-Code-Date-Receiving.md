@@ -9,4 +9,4 @@ This screen displays some information and some you need to enter.
 5. Quantity On Pallet:  You need to enter item quantity (how many you need to put on this current pallet), you can't enter more than total Quantity of this item
 6. Code Date         : It display with default date as current date. You need to choose date as per your choice. 
 
-![](Images/screens/receiving/2_po_number_receiving.png)
+![](Images/screens/receiving/7_quantity_on_pallet_code_date_receiving.png)
