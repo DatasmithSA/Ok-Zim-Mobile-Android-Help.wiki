@@ -10,7 +10,7 @@ This screen displays some information and some you need to enter.
 
 ![](Images/screens/stockTake/4_qunatity_on_pallet.png)
 
-* After enter all detail. It will display dialog with PalletId on screen.
+* After enter all details. It will display dialog with PalletId on screen.
 
 ![](Images/screens/stockTake/6_success_dialog.png)
 
