@@ -1,7 +1,11 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives you two boxes for entering information,
-1. Slot Id : Enter Slot Id
-2. Slot Check Digit : Enter Slot Check Digit. (According to this digit after Empty Location screen it will display next screen may be its an Enter item number / barcode or may be its Pallet Id screen)
+This screen displays some information and some you need to enter.
+1. Item Number       : It display number of your item. 
+2. Item Description  : It display your item description.
+3. Unit Of Measure   : You need to choose from drop down, unit of your item. Ex. kg
+4. Batch Code        : You need to enter your batch code.
+5. Quantity On Pallet: You have to enter item quantity which you are put on pallet.
+6. Code Date         : It display with default date as current date. You need to choose date as per your choice. 
 
 ![](Images/screens/receiving/2_po_number_receiving.png)
