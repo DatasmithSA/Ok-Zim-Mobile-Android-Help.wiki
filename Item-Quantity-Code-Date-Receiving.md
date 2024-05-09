@@ -10,3 +10,8 @@ This screen displays some information and some you need to enter.
 6. Code Date         :  You need to choose date as per your choice. 
 
 ![](Images/screens/receiving/7_quantity_on_pallet_code_date_receiving.png)
+
+* You can select your date from this dialog after click on date section.
+
+![](Images/screens/receiving/8_date_selection_receiving.png)
+
