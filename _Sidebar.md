@@ -20,7 +20,6 @@
   - [New Slot Id](New-Slot-Id)
 * Stock Take
   - [New Stock Take Entry](New-Stock-Take-Entry)
-  - [Another Stock Take Item](Another-Stock-Take-Item)
   - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
   - [Stock Take Item Details](Stock-Take-Item-Details)
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
