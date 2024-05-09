@@ -1,4 +1,5 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives to option "Yes" and "No"
-If you want to do cycle count process than click on "Yes" button, otherwise click on "No" button. 
+* PalletId : You have to enter PalletId here.
+
+![](Images/screens/putaway/1_pallet_id_putaway.png)
