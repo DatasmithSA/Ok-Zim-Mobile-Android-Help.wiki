@@ -7,4 +7,4 @@
 3. Location Bay Bin : This display Bay and Bin value.
 4. Check Digit :  You have to enter destination location Slot Check Digit.
 
-![](Images/screens/replenishment/2_check_digit_replenishment.png)
+![](Images/screens/replenishment/4_check_digit_destination_location_replenishment.png)
