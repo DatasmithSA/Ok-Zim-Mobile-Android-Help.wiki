@@ -36,10 +36,11 @@
   - [New Check Labelling](New-Check-Labelling)
   - [Scan Pallet Label](Scan-Pallet-Label)
 * PutAway
-  - [Bin Available](Bin-Available)
-  - [Next Pallet Id](Next-Pallet-Id)
   - [Scan Pallet Id](Scan-Pallet-Id)
   - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
+  - [Bin Available](Bin-Available)
+  - [Next Pallet Id](Next-Pallet-Id)
+
 * Replenishment
   - [New Replenishment](New-Replenishment)
   - [Destination Location](Destination-Location)
