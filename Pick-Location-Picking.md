@@ -1,7 +1,9 @@
-![](Images/ok_zim_app_logo.webp)
+* This screen displays some information related to item, to Pick this item you need to enter check digit.
 
-This screen gives you two boxes for entering information,
-1. Slot Id : Enter Slot Id
-2. Slot Check Digit : Enter Slot Check Digit. (According to this digit after Empty Location screen it will display next screen may be its an Enter item number / barcode or may be its Pallet Id screen)
+1. Sales Order : This display Sales Order Number.
+2. Customer Number : This display Customer Number.
+3. Trolley Number : This display Trolley Number if you entered it before in picking.
+4. Aisle :  This display Aisle detail (Alpha mike).
+5.
 
-![](Images/screens/cycleCount/2_cc_slot_id_check_digit.png)
+![](Images/screens/putaway/2_check_digit_putaway.png)
