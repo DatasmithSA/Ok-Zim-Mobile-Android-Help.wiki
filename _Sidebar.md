@@ -50,8 +50,8 @@
 * Picking
   - [New Order Picking](New-Order-Picking)
   - [Pick Location Picking](Pick-Location-Picking)
-  - [Barcode Picking](Barcode-Picking)
   - [Trolley Number Picking](Trolley-Number-Picking)
+  - [Barcode Picking](Barcode-Picking)
   - [Batch Code Picking](Batch-Code-Picking)
   - [Pick Cases Picking](Pick-Cases-Picking)
   - [New Trolley Number Picking](New-Trolley-Number-Picking)
