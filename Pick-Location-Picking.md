@@ -1,3 +1,5 @@
+![](Images/ok_zim_app_logo.webp)
+
 * This screen displays some information related to item, to Pick this item you need to enter check digit.
 
 1. Sales Order : This display Sales Order Number.
