@@ -43,8 +43,8 @@
 
 * Replenishment
   - [New Replenishment](New-Replenishment)
+  - [PickUp Location Check Digit Replenishment](PickUp-Location-Check-Digit-Replenishment)
   - [Destination Location](Destination-Location)
-  - [Check Digit Replenishment](Check-digit-Replenishment)
   - [Scan PalletId Replenishment](Scan-PalletId-Replenishment)
 * Picking
   - [New Order Picking](New-Order-Picking)
