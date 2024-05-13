@@ -13,7 +13,7 @@
 7. Code Date : You have to choose Code Date.
 8. Batch Code : You have to enter Batch Code.
 
-* NOTE : Just need to add Quantity in 2nd and 3rd count.
+* NOTE : Just need to add Quantity in 2nd and 3rd count, other all details are displays there.
 
 ![](Images/screens/takeOn/5_after_barcode_prodcut_Detail.png)
 
