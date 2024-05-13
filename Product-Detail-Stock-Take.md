@@ -15,3 +15,7 @@
 
 
 ![](Images/screens/takeOn/5_after_barcode_prodcut_Detail.png)
+
+![](Images/screens/takeOn/7_2nd_count_product_detail.png)
+
+![](Images/screens/takeOn/8_3rd_count_item_detail.png)
