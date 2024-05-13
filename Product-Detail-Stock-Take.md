@@ -14,4 +14,4 @@
 8. Batch Code : You have to enter Batch Code.
 
 
-![](Images/screens/takeOn/1_incompelete_stock_take_list.png)
+![](Images/screens/takeOn/5_after_barcode_prodcut_Detail.png)
