@@ -1,7 +1,10 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives you two boxes for entering information,
-1. Slot Id : Enter Slot Id
-2. Slot Check Digit : Enter Slot Check Digit. (According to this digit after Empty Location screen it will display next screen may be its an Enter item number / barcode or may be its Pallet Id screen)
+* This screen displays some information related to item, to Pick this item you need to enter Trolley Number.
 
-![](Images/screens/cycleCount/2_cc_slot_id_check_digit.png)
+1. Sales Order : This display Sales Order Number.
+2. Customer Number : This display Customer Number.
+3. Trolley Number : You have to enter Trolley Number.
+
+
+![](Images/screens/picking/3_trplley_number_picking.png)

@@ -1,4 +1,6 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives to option "Yes" and "No"
-If you want to do cycle count process than click on "Yes" button, otherwise click on "No" button. 
+* This screen gives you list of stock takes.
+* For that list you need to click on DOWNLOAD button, which is display in bottom of the screen.
+
+![](Images/screens/takeOn/1_incompelete_stock_take_list.png)

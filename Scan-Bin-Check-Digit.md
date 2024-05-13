@@ -1,4 +1,10 @@
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives to option "Yes" and "No"
-If you want to do cycle count process than click on "Yes" button, otherwise click on "No" button. 
+* This screen displays some information for location to putaway the item and you need to enter check digit.
+
+1. Location Zone : This display Zone.
+2. Location Aisle AM : This display Aisle AM (Alpha Mike).
+3. Location Bay Bin : This display Bay and Bin value.
+4. Check Digit :  You have to enter location Slot Check Digit.
+
+![](Images/screens/putaway/2_check_digit_putaway.png)

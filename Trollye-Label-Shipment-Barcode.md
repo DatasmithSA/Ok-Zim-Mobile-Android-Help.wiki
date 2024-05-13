@@ -1,5 +1,10 @@
 
 ![](Images/ok_zim_app_logo.webp)
 
-This screen gives to option "Yes" and "No"
-If you want to do cycle count process than click on "Yes" button, otherwise click on "No" button. 
+* You have to enter some details.
+1. Trolley Barcode : You have to enter Trolley Barcode or Trolley Number here.
+2. Shipment Barcode : You have to enter Shipment Barcode here.
+
+* Then press Continue button, loading process will be finish.
+
+![](Images/screens/loading/2_trolly_barcode_shipment_barcode.png)

@@ -20,7 +20,6 @@
   - [New Slot Id](New-Slot-Id)
 * Stock Take
   - [New Stock Take Entry](New-Stock-Take-Entry)
-  - [Another Stock Take Item](Another-Stock-Take-Item)
   - [Stock Take Item Barcode](Stock-Take-Item-Barcode)
   - [Stock Take Item Details](Stock-Take-Item-Details)
   - [Stock Take Slot Details](Stock-Take-Slot-Details)
@@ -36,21 +35,23 @@
 * Labelling
   - [New Check Labelling](New-Check-Labelling)
   - [Scan Pallet Label](Scan-Pallet-Label)
+
 * PutAway
-  - [Bin Available](Bin-Available)
-  - [Next Pallet Id](Next-Pallet-Id)
   - [Scan Pallet Id](Scan-Pallet-Id)
   - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
+  - [Bin Available](Bin-Available)
+
 * Replenishment
   - [New Replenishment](New-Replenishment)
-  - [Destination Location](Destination-Location)
-  - [Check Digit Replenishment](Check-digit-Replenishment)
+  - [PickUp Location Check Digit Replenishment](PickUp-Location-Check-Digit-Replenishment)
   - [Scan PalletId Replenishment](Scan-PalletId-Replenishment)
+  - [Destination Location](Destination-Location)
+
 * Picking
   - [New Order Picking](New-Order-Picking)
   - [Pick Location Picking](Pick-Location-Picking)
-  - [Barcode Picking](Barcode-Picking)
   - [Trolley Number Picking](Trolley-Number-Picking)
+  - [Barcode Picking](Barcode-Picking)
   - [Batch Code Picking](Batch-Code-Picking)
   - [Pick Cases Picking](Pick-Cases-Picking)
   - [New Trolley Number Picking](New-Trolley-Number-Picking)
