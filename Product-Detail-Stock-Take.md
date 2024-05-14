@@ -20,3 +20,8 @@
 ![](Images/screens/takeOn/7_2nd_count_product_detail.png)
 
 ![](Images/screens/takeOn/8_3rd_count_item_detail.png)
+
+* At the end if your count is match than it will display dialog.
+
+![](Images/screens/takeOn/9_stock_take_done.png)
+
