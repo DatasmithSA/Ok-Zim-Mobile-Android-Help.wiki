@@ -1,6 +1,6 @@
 ![](Images/ok_zim_app_logo.webp)
 
-* This screen displays some information for pick up location to Replenishment the item and you need to enter check digit.
+* This screen displays information for the pick up location to replenish the stock and you need to enter check digit of the location.
 
 1. Location Zone : This display Zone.
 2. Location Aisle AM : This display Aisle AM (Alpha Mike).
